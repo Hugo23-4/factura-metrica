@@ -9,6 +9,7 @@ Entrega de la 1ª evaluación del Proyecto Intermodular (0492) · 30/11/2026 · 
 | `ADR-002 - Datos en el dispositivo y API FastAPI aparte.pdf` | Por qué la demo funciona en local y la API avanza aparte |
 | `Plan de calidad y pruebas.pdf` | Definición de «hecho», tipos de prueba, pruebas manuales del Sprint 2 y resultados |
 | `Plan de entregas y riesgos.pdf` | Entregas hasta la defensa, plan de la 2ª evaluación y riesgos |
+| `Tablero inicial.pdf` | Columnas del tablero, límite de trabajo en curso y reparto de las 20 historias |
 | `evidencias/jest-app.txt` | Salida de `npx jest --verbose` y `npx tsc --noEmit` (69 de 69 pruebas) |
 | `evidencias/pytest-backend.txt` | Salida de `python -m pytest -v` en `backend/` (17 de 17 pruebas) |
 
